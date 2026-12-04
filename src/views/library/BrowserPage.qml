@@ -23,6 +23,7 @@ Maui.PageLayout
     altHeader: Maui.Handy.isMobile && !root.useSplitToolBars
     headerMargins: Maui.Style.defaultPadding
     floatingFooter: root.useSplitToolBars
+    headBar.forceCenterMiddleContent: true
     headBar.preferredHeight: Maui.Style.rowHeightAlt
     headBar.topPadding: Maui.Style.defaultPadding
     headBar.bottomPadding: Maui.Style.defaultPadding
@@ -61,6 +62,21 @@ Maui.PageLayout
 
         _browser.currentView.currentIndex = index
         _browser.currentView.forceActiveFocus()
+    }
+
+    FB.DeleteDialog
+    {
+        id: _deleteFilesDialog
+        onConfirmed: (urls) =>
+        {
+            _libraryList.removeFiles(urls)
+            if (_selectionbar.count > 0 && urls.length === _selectionbar.count
+                    && urls.every(url => _selectionbar.contains(url)))
+            {
+                _selectionbar.clear()
+                root.selectionMode = false
+            }
+        }
     }
 
     LibraryMenu
@@ -246,28 +262,25 @@ Maui.PageLayout
 
         ToolSeparator
         {
-            visible: !root.useSplitToolBars
             bottomPadding: 10
             topPadding: 10
-        },
-
-        Maui.SearchField
-        {
-            visible: !root.useSplitToolBars
-            placeholderText: i18n("Search...")
-            implicitWidth: 200
-            onAccepted: _libraryModel.filter = text
-            onCleared: _libraryModel.filter = ""
         }
     ]
 
-    headBar.middleContent: Maui.SearchField
+    middleContent: Item
     {
-        visible: root.useSplitToolBars
         Layout.fillWidth: true
-        placeholderText: i18n("Search...")
-        onAccepted: _libraryModel.filter = text
-        onCleared: _libraryModel.filter = ""
+        implicitHeight: _librarySearchField.implicitHeight
+
+        Maui.SearchField
+        {
+            id: _librarySearchField
+            anchors.centerIn: parent
+            width: Math.min(parent.width, Maui.Style.units.gridUnit * 24)
+            placeholderText: i18n("Search...")
+            onAccepted: _libraryModel.filter = text
+            onCleared: _libraryModel.filter = ""
+        }
     }
 
     rightContent: [
@@ -324,7 +337,7 @@ Maui.PageLayout
 
             MenuItem
             {
-                text: i18n("Preferences")
+                text: i18n("Settings")
                 icon.name: "settings-configure"
                 onTriggered: windowRoot.openSettingsDialog()
             }
@@ -681,8 +694,6 @@ Maui.PageLayout
             onTriggered:
             {
                 removeFiles(_selectionbar.uris)
-                _selectionbar.clear()
-                root.selectionMode = false
             }
         }
     }
@@ -702,7 +713,11 @@ Maui.PageLayout
 
     function removeFiles(urls)
     {
-        _libraryList.removeFiles(urls)
+        if (!urls || urls.length === 0)
+            return
+
+        _deleteFilesDialog.urls = Array.from(urls)
+        _deleteFilesDialog.open()
     }
 
 }

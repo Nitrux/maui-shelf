@@ -14,10 +14,6 @@ Maui.ContextualMenu
 
     enabled: !!item
 
-    title: item ? item.label : ""
-    Maui.Controls.subtitle: item ? Maui.Handy.formatSize(item.size) : ""
-    icon.source: item ? item.url : ""
-
     MenuItem
     {
         text: i18n("Open Location")

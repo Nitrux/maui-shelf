@@ -213,6 +213,72 @@ Item
                 }
             }
 
+            Maui.Popup
+            {
+                id: _searchPopup
+                parent: _searchButton
+                anchors.centerIn: undefined
+                x: parent.width - width
+                y: -height - Maui.Style.space.small
+                width: Math.min(Maui.Style.units.gridUnit * 25,
+                                _viewerArea.width - _viewerArea.toolBarsMargins * 2)
+                height: _searchField.implicitHeight + topPadding + bottomPadding
+                padding: Maui.Style.space.small
+                margins: 0
+                modal: false
+                focus: true
+                visible: _pdfViewer.searchVisible
+                closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutsideParent
+
+                enter: Transition
+                {
+                    NumberAnimation
+                    {
+                        property: "opacity"
+                        from: 0
+                        to: 1
+                        duration: Maui.Style.enableEffects ? Maui.Style.units.shortDuration : 0
+                        easing.type: Easing.InOutQuad
+                    }
+                }
+
+                exit: Transition
+                {
+                    NumberAnimation
+                    {
+                        property: "opacity"
+                        from: 1
+                        to: 0
+                        duration: Maui.Style.enableEffects ? Maui.Style.units.shortDuration : 0
+                        easing.type: Easing.InOutQuad
+                    }
+                }
+
+                onOpened: _searchField.forceActiveFocus()
+                onClosed: _pdfViewer.searchVisible = false
+
+                Maui.SearchField
+                {
+                    id: _searchField
+                    anchors.fill: parent
+                    text: _pdfViewer.currentSearchTerm
+
+                    onAccepted: _pdfViewer.search(text)
+                    onCleared: _pdfViewer.search("")
+
+                    actions: [
+                        Action
+                        {
+                            text: i18n("Case sensitive")
+                            checkable: true
+                            icon.name: "format-text-uppercase"
+                            checked: _pdfViewer.searchSensitivity === Qt.CaseSensitive
+                            onTriggered: _pdfViewer.searchSensitivity = checked ? Qt.CaseSensitive : Qt.CaseInsensitive
+                        }
+                    ]
+                }
+            }
+
             ColumnLayout
             {
                 id: _bottomBars
@@ -224,41 +290,16 @@ Item
 
                 Maui.ToolBar
                 {
-                    id: _footerSearchBar
-                    visible: _pdfViewer.searchVisible
-                    Layout.fillWidth: true
-                    position: ToolBar.Footer
-
-                    middleContent: Maui.SearchField
-                    {
-                        id: _searchField
-                        Layout.fillWidth: true
-                        Layout.maximumWidth: 500
-                        Layout.alignment: Qt.AlignHCenter
-                        text: _pdfViewer.currentSearchTerm
-
-                        onAccepted: _pdfViewer.search(text)
-                        onCleared: _pdfViewer.search("")
-
-                        actions: [
-                            Action
-                            {
-                                text: i18n("Case sensitive")
-                                checkable: true
-                                icon.name: "format-text-uppercase"
-                                checked: _pdfViewer.searchSensitivity === Qt.CaseSensitive
-                                onTriggered: _pdfViewer.searchSensitivity = checked ? Qt.CaseSensitive : Qt.CaseInsensitive
-                            }
-                        ]
-                    }
-                }
-
-                Maui.ToolBar
-                {
                     id: _footerMainBar
                     Layout.fillWidth: true
                     position: ToolBar.Footer
                     forceCenterMiddleContent: false
+
+                    background: Rectangle
+                    {
+                        color: Maui.Theme.backgroundColor
+                        radius: Maui.Style.radiusV
+                    }
 
                     leftContent: [
                         ToolButton
@@ -339,11 +380,12 @@ Item
 
                     rightContent: ToolButton
                     {
-                        icon.name: "search"
+                        id: _searchButton
+                        icon.name: "edit-find"
                         checkable: true
                         checked: _pdfViewer.searchVisible
                         Maui.Controls.toolTipText: checked ? i18n("Hide search bar") : i18n("Search in document")
-                        onToggled: _pdfViewer.searchVisible = checked
+                        onClicked: control.toggleSearch()
                     }
                 }
             }
