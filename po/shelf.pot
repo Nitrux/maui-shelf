@@ -1,0 +1,277 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-shelf package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-shelf\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-shelf/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/views/viewer/PdfViewer.qml:155
+msgid "(untitled)"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:347
+msgid "About"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:179
+msgid "Add"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:468
+msgid "Add sources to manage your documents."
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:308
+msgid "All"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:250
+msgid "Ascending"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:86
+msgid "Auto Scan"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:87
+msgid ""
+"Automatically rescan document sources while Shelf is open to keep your "
+"collection up to date."
+msgstr ""
+
+#: src/views/viewer/DocumentViewer.qml:238
+msgid "Back to browser"
+msgstr ""
+
+#: src/views/viewer/DocumentViewer.qml:289
+msgid "Browse Horizontally"
+msgstr ""
+
+#: src/main.cpp:42
+msgid "Browse and view your documents."
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:272
+msgid "Case sensitive"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:122
+msgid "Clear All"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:143
+msgid "Close sidebar"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:308
+msgid "Comics"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:136
+msgid "Contents"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:115
+msgid "Continue Reading"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:232
+msgid "Date"
+msgstr ""
+
+#: src/views/library/LibraryMenu.qml:29
+msgid "Delete"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:257
+msgid "Descending"
+msgstr ""
+
+#: src/main.cpp:47 src/main.cpp:48
+msgid "Developer"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:101
+msgid "Display thumbnail previews."
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:56
+msgid "Document"
+msgstr ""
+
+#: src/views/viewer/EpubViewer.qml:32
+msgid "EPUB support is unavailable"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:308
+msgid "EPUBs"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:128
+msgid "Enable OCR"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:129
+msgid ""
+"Enable optical character recognition when supported by the document viewer."
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:63
+msgid "First Page"
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:40 src/views/viewer/DocumentViewer.qml:305
+msgid "Fullscreen"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:83
+msgid "General"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:213
+msgid "Grid"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:387
+msgid "Hide search bar"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:312
+msgid "Hide table of contents"
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:78
+msgid "Last Page"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:204
+msgid "List"
+msgstr ""
+
+#: src/views/viewer/DocumentViewer.qml:195
+msgid "Move Left"
+msgstr ""
+
+#: src/views/viewer/DocumentViewer.qml:208
+msgid "Move Right"
+msgstr ""
+
+#: src/views/viewer/DocumentViewer.qml:126
+msgid "Nothing here"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:467
+msgid "Nothing here!"
+msgstr ""
+
+#: src/views/library/LibraryMenu.qml:19
+msgid "Open Location"
+msgstr ""
+
+#: src/views/viewer/DocumentViewer.qml:127
+msgid "Open a document file to view it"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:116
+msgid "Open a recent document to continue reading where you left off."
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:308
+msgid "PDFs"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:157
+msgid "Page %1"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:100
+msgid "Previews"
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:33
+msgid "Reader"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:69
+msgid "Remove"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:348
+msgid "Save Changes"
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:93
+msgid "Search"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:387
+msgid "Search in document"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:280
+msgid "Search..."
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:340
+msgid "Settings"
+msgstr ""
+
+#: src/main.cpp:40 src/main.qml:19
+msgid "Shelf"
+msgstr ""
+
+#: src/views/viewer/EpubViewer.qml:33
+msgid "Shelf does not currently provide an EPUB reader."
+msgstr ""
+
+#: src/views/ShortcutsDialog.qml:26 src/views/library/BrowserPage.qml:333
+#: src/views/viewer/DocumentViewer.qml:314
+msgid "Shortcuts"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:297 src/views/library/BrowserPage.qml:376
+msgid "Show"
+msgstr ""
+
+#: src/views/viewer/PdfViewer.qml:312
+msgid "Show table of contents"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:240
+msgid "Size"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:141
+msgid "Sources"
+msgstr ""
+
+#: src/views/SettingsDialog.qml:124
+msgid "Text Detection"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:224
+msgid "Title"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:184
+msgid "p. %1"
+msgstr ""
+
+#: src/views/library/BrowserPage.qml:183
+msgid "p. %1 / %2"
+msgstr ""
+
+#: src/main.cpp:44
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""

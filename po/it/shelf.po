@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-shelf\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-shelf/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-02-27 14:49+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
@@ -15,297 +15,548 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 24.12.2\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:48
-#, kde-format
-msgid "Browse and view your documents."
-msgstr "Sfoglia e visualizza i tuoi documenti."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f3f9d0e09c56840ff80b5d6ca0ab0e707db994c1138b434cea337ca5d8b40573",
+# "contextual:6192c0667e6d56fad1bd293845b2309c94c153f320f4f51e3b5e9caf8a73d169"]]
+#: src/views/viewer/PdfViewer.qml:155
+msgid "(untitled)"
+msgstr "(Senza titolo)"
 
-#: src/main.cpp:53
-#, kde-format
-msgid "Developer"
-msgstr "Sviluppatore"
-
-#: src/main.cpp:60
-#, kde-format
-msgid "Peruse Developers"
-msgstr "Gli sviluppatori di Peruse"
-
-#: src/models/placesmodel.cpp:8
-#, kde-format
-msgid "Favorites"
-msgstr "Preferiti"
-
-#: src/models/placesmodel.cpp:9
-#, kde-format
-msgid "Downloads"
-msgstr "Scaricamenti"
-
-#: src/models/placesmodel.cpp:10
-#, kde-format
-msgid "Documents"
-msgstr "Documenti"
-
-#: src/models/placesmodel.cpp:11
-#, kde-format
-msgid "Comics"
-msgstr "Fumetti"
-
-#: src/models/placesmodel.cpp:12
-#, kde-format
-msgid "PDFs"
-msgstr "PDF"
-
-#: src/models/placesmodel.cpp:13
-#, kde-format
-msgid "Collection"
-msgstr "Collezione"
-
-#: src/models/placesmodel.cpp:18 src/models/placesmodel.cpp:45
-#: src/views/library/LibraryMenu.qml:48
-#, kde-format
-msgid "Tags"
-msgstr "Etichette"
-
-#: src/views/cloud/CloudView.qml:30 src/views/library/LibraryView.qml:123
-#, kde-format
-msgid "Title"
-msgstr "Titolo"
-
-#: src/views/cloud/CloudView.qml:36
-#, kde-format
-msgid "Add date"
-msgstr "Aggiungi data"
-
-#: src/views/cloud/CloudView.qml:42
-#, kde-format
-msgid "Creation date"
-msgstr "Data di creazione"
-
-#: src/views/cloud/CloudView.qml:48
-#, kde-format
-msgid "Format"
-msgstr "Formato"
-
-#: src/views/cloud/CloudView.qml:54 src/views/library/LibraryView.qml:139
-#, kde-format
-msgid "Size"
-msgstr "Dimensione"
-
-#: src/views/library/LibraryMenu.qml:39
-#, kde-format
-msgid "UnFav it"
-msgstr "Rimuovilo dai preferiti"
-
-#: src/views/library/LibraryMenu.qml:55
-#, kde-format
-msgid "Info"
-msgstr "Informazioni"
-
-#: src/views/library/LibraryMenu.qml:65 src/views/library/LibraryView.qml:468
-#: src/views/Viewer/Viewer.qml:102
-#, kde-format
-msgid "Share"
-msgstr "Condividi"
-
-#: src/views/library/LibraryMenu.qml:79
-#, kde-format
-msgid "Select"
-msgstr "Seleziona"
-
-#: src/views/library/LibraryMenu.qml:95
-#, kde-format
-msgid "Save as"
-msgstr "Salva come"
-
-#: src/views/library/LibraryMenu.qml:102
-#, kde-format
-msgid "Open with"
-msgstr "Apri con"
-
-#: src/views/library/LibraryMenu.qml:119
-#, kde-format
-msgid "Go to Folder"
-msgstr "Vai alla cartella"
-
-#: src/views/library/LibraryMenu.qml:131
-#, kde-format
-msgid "Open Location"
-msgstr "Apri posizione"
-
-#: src/views/library/LibraryMenu.qml:143
-#, kde-format
-msgid "Remove"
-msgstr "Rimuovi"
-
-#: src/views/library/LibraryView.qml:83
-#, kde-format
-msgid "Toggle sidebar"
-msgstr "Attiva/disattiva la barra laterale"
-
-#: src/views/library/LibraryView.qml:94 src/views/library/LibraryView.qml:451
-#, kde-format
-msgid "Open"
-msgstr "Apri"
-
-#: src/views/library/LibraryView.qml:103
-#, kde-format
-msgid "List"
-msgstr "Lista"
-
-#: src/views/library/LibraryView.qml:112
-#, kde-format
-msgid "Grid"
-msgstr "Griglia"
-
-#: src/views/library/LibraryView.qml:131
-#, kde-format
-msgid "Date"
-msgstr "Data"
-
-#: src/views/library/LibraryView.qml:149
-#, kde-format
-msgid "Ascending"
-msgstr "Crescente"
-
-#: src/views/library/LibraryView.qml:156
-#, kde-format
-msgid "Descending"
-msgstr "Decrescente"
-
-#: src/views/library/LibraryView.qml:165
-#, kde-format
-msgid "Settings"
-msgstr "Impostazioni"
-
-#: src/views/library/LibraryView.qml:172
-#, kde-format
+#: src/views/library/BrowserPage.qml:347
 msgid "About"
 msgstr "Informazioni su"
 
-#: src/views/library/LibraryView.qml:184
-#, kde-format
-msgid "Filter..."
-msgstr "Filtro..."
-
-#: src/views/library/LibraryView.qml:215
-#, kde-format
-msgid "Nothing here!"
-msgstr "Non c'è niente qui."
-
-#: src/views/library/LibraryView.qml:216
-#, kde-format
-msgid "Add new sources to manage your documents."
-msgstr "Aggiungi nuove fonti per gestire i tuoi documenti."
-
-#: src/views/library/LibraryView.qml:222
-#, kde-format
-msgid "Open file"
-msgstr "Apri file"
-
-#: src/views/library/LibraryView.qml:228
-#, kde-format
-msgid "Add sources"
-msgstr "Aggiungi fonti"
-
-#: src/views/library/LibraryView.qml:461
-#, kde-format
-msgid "Tag"
-msgstr "Etichetta"
-
-#: src/views/library/LibraryView.qml:478
-#, kde-format
-msgid "Export"
-msgstr "Esporta"
-
-#: src/views/library/Sidebar.qml:60
-#, kde-format
-msgid "Tags!"
-msgstr "Etichetta."
-
-#: src/views/library/Sidebar.qml:61
-#, kde-format
-msgid "Your tags will be listed here"
-msgstr "Le tue etichette verranno elencate qui"
-
-#: src/views/SettingsDialog.qml:53
-#, kde-format
-msgid "General"
-msgstr "Generale"
-
-#: src/views/SettingsDialog.qml:71
-#, kde-format
-msgid "Auto Scan"
-msgstr "Analizza automaticamente"
-
-#: src/views/SettingsDialog.qml:72
-#, kde-format
-msgid ""
-"Scan all the document sources on startup to keep your collection up to date."
-msgstr ""
-"Analizza tutte le fonti di documenti all'avvio per tenere la collezione "
-"aggiornata."
-
-#: src/views/SettingsDialog.qml:85
-#, kde-format
-msgid "Previews"
-msgstr "Anteprime"
-
-#: src/views/SettingsDialog.qml:86
-#, kde-format
-msgid "Display thumbnail previews."
-msgstr "Visualizza miniature di anteprima."
-
-#: src/views/SettingsDialog.qml:99
-#, kde-format
-msgid "Sources"
-msgstr "Fonti"
-
-#: src/views/SettingsDialog.qml:138
-#, kde-format
+#: src/views/SettingsDialog.qml:179
 msgid "Add"
 msgstr "Aggiungi"
 
-#: src/views/SettingsDialog.qml:155
-#, kde-format
-msgid "Scan now"
-msgstr "Analizza adesso"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8e3dd49bf399377d17163a39c30a41f67e84b0c80bfbb10c39b04830b018ed61",
+# "contextual:d662b200e38e4122f134ff762c5783e87e43a0e644dc9c3f336ae196175b5ac0"]]
+#: src/views/library/BrowserPage.qml:468
+msgid "Add sources to manage your documents."
+msgstr "Aggiungi fonti per gestire i tuoi documenti."
 
-#: src/views/Viewer/Viewer.qml:42 src/views/Viewer/Viewer.qml:57
-#, kde-format
-msgid "Nothing here"
-msgstr "Non c'è niente qui"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7f65ef4af637ae9b348393b844f2358baf03b3ed29b8305574efdef89346abe8",
+# "contextual:60cb9d74c1037e7af065a3ff0d3f97ad08f3ba57cc85f89e288b2b99eab546cd"]]
+#: src/views/library/BrowserPage.qml:308
+msgid "All"
+msgstr "Tutti"
 
-#: src/views/Viewer/Viewer.qml:43
-#, kde-format
-msgid "Drop or open a document to view."
-msgstr "Rilascia o apri un documento per visualizzarlo."
+#: src/views/library/BrowserPage.qml:250
+msgid "Ascending"
+msgstr "Crescente"
 
-#: src/views/Viewer/Viewer.qml:58
-#, kde-format
-msgid "Open a document file to view it"
-msgstr "Apri un file documento per visualizzarlo"
+#: src/views/SettingsDialog.qml:86
+msgid "Auto Scan"
+msgstr "Analizza automaticamente"
 
-#: src/views/Viewer/Viewer.qml:64
-#, kde-format
-msgid "Browser"
-msgstr "Browser"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cc97247b0a14202235947071dcdd4fbd110f1e46560caf65d97ffb8389fd9865",
+# "contextual:b500cfbb50db7b370a73d455420cec68fd84d5bfd4da15ede0344cc7ff353654"]]
+#: src/views/SettingsDialog.qml:87
+msgid ""
+"Automatically rescan document sources while Shelf is open to keep your "
+"collection up to date."
+msgstr ""
+"Riscansiona automatica delle fonti dei documenti mentre la libreria è aperta"
+" per mantenere la tua collezione aggiornata."
 
-#: src/views/Viewer/Viewer.qml:90
-#, kde-format
-msgid "Doodle"
-msgstr "Doodle"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8fb63acd75fbfdf52702376ca9d061a6cc9ab2a65a99cd6d31c33ed6ac446aa6",
+# "contextual:391698a0e5c8c5a4952cb2bbd8000bd9957c1a78deb45913856fb0ebef0a5353"]]
+#: src/views/viewer/DocumentViewer.qml:238
+msgid "Back to browser"
+msgstr "Torna al browser"
 
-#: src/views/Viewer/Viewer.qml:116
-#, kde-format
+#: src/views/viewer/DocumentViewer.qml:289
 msgid "Browse Horizontally"
 msgstr "Sfoglia orizzontalmente"
 
-#: src/views/Viewer/Viewer.qml:140
-#, kde-format
+#: src/main.cpp:42
+msgid "Browse and view your documents."
+msgstr "Sfoglia e visualizza i tuoi documenti."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["09d4e4792f88321a0686ee7ee89e29b95f1d510c04eb688cd8c381d268c7e3f4",
+# "contextual:91f82c1fed1369b2415922aee62710290e43a8749127d79a18beaeb0264643f3"]]
+#: src/views/viewer/PdfViewer.qml:272
+msgid "Case sensitive"
+msgstr "Case sensibile"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff5f45478751226da8221fb64df044c908e2c0097d8efc9882ecfdde0ac0d0db",
+# "contextual:0c508e945378d3a51afbf9009539a382a57fb387089dbea314226a8cf5f64aab"]]
+#: src/views/library/BrowserPage.qml:122
+msgid "Clear All"
+msgstr "Cancella tutto"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["80cf79af58ec6acdd245f979cf9198d8aba60a97af2a4c7526dff77b590cb36c",
+# "contextual:4c140ead68a40332613068b5d9e8c7c53bf1d0e67479ed0fba8aac5f651f87dd"]]
+#: src/views/viewer/PdfViewer.qml:143
+msgid "Close sidebar"
+msgstr "Chiudi barra laterale"
+
+#: src/views/library/BrowserPage.qml:308
+msgid "Comics"
+msgstr "Fumetti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f5eb3b1ff4ff0eff43ab56dab67a2e2bc43243478661262f1bbf189b4de1fa4e",
+# "contextual:4067d1af01e8dc804c8c9beb609bb4dbb5fb0768301bd06de4996f96f5bbd0f0"]]
+#: src/views/viewer/PdfViewer.qml:136
+msgid "Contents"
+msgstr "Contenuti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["78861aa5053e322ac7ee05fb678016ebdc001a6a1953377c993a662df8ebad59",
+# "contextual:10518b3b23c9fa9a3da11397fe610d78c1e4cb18058078a30f93b4702c732e6a"]]
+#: src/views/library/BrowserPage.qml:115
+msgid "Continue Reading"
+msgstr "Continua a leggere"
+
+#: src/views/library/BrowserPage.qml:232
+msgid "Date"
+msgstr "Data"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7efe336bd548c1eb2ddfa0bd4cb809ee7210f0896649795e33cfe51d34e0d8b5",
+# "contextual:af835fb08c7969786dea4901a2a95801246c813fa186f36ec33ef78d72477c6e"]]
+#: src/views/library/LibraryMenu.qml:29
+msgid "Delete"
+msgstr "Elimina"
+
+#: src/views/library/BrowserPage.qml:257
+msgid "Descending"
+msgstr "Decrescente"
+
+#: src/main.cpp:47 src/main.cpp:48
+msgid "Developer"
+msgstr "Sviluppatore"
+
+#: src/views/SettingsDialog.qml:101
+msgid "Display thumbnail previews."
+msgstr "Visualizza miniature di anteprima."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d6bd8c0aeee80fedb2dbf05c973100c3db04be90c072a88572533f2684131a36",
+# "contextual:a030cb5d737fe54f1a5174ce527d8d59f500093467cf9232d1a73bea7a90ae3a"]]
+#: src/views/ShortcutsDialog.qml:56
+msgid "Document"
+msgstr "Document"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8b610d27115da9ba83764801e249be81fdf3aedd8f877e2134ad28126c346959",
+# "contextual:b7747f268490eee9997787297ef3d053d90936244d16395bb83826ac1c40eb43"]]
+#: src/views/viewer/EpubViewer.qml:32
+msgid "EPUB support is unavailable"
+msgstr "Il supporto per i file EPUB non è disponibile."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3433a1e4005db19c8ff11be362419502c3fbb9e564dd57311b4fdc35f60d50bc",
+# "contextual:60cb9d74c1037e7af065a3ff0d3f97ad08f3ba57cc85f89e288b2b99eab546cd"]]
+#: src/views/library/BrowserPage.qml:308
+msgid "EPUBs"
+msgstr "EPUB"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["64c6bc732bba717ef800b9ed930914aa8244cd1570ff88c7c44b0be1e75eb3e5",
+# "contextual:d81b60f0b30b13e9b2f6fcc1137931a14920f8a2c2bb0b2f0e4df4edffe87345"]]
+#: src/views/SettingsDialog.qml:128
+msgid "Enable OCR"
+msgstr ""
+"Abilita il riconoscimento ottico dei caratteri quando il visualizzatore di "
+"documenti lo supporta."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["64c6bc732bba717ef800b9ed930914aa8244cd1570ff88c7c44b0be1e75eb3e5",
+# "contextual:27f867f6b8b0806ff6d0fe84875b45e78796174b68e88a42c0c4ebf650f2f374"]]
+#: src/views/SettingsDialog.qml:129
+msgid ""
+"Enable optical character recognition when supported by the document viewer."
+msgstr ""
+"Abilita il riconoscimento ottico dei caratteri quando il visualizzatore di "
+"documenti lo supporta."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38d8a289a24ed26764b5a3cc86c63f047a76a3a0214a5d481e68b630dba5a14f",
+# "contextual:84c7ac24a3b27c89db07e7c3e2e7933cff53db8474a77a3123d639c2bd6ab11a"]]
+#: src/views/ShortcutsDialog.qml:63
+msgid "First Page"
+msgstr "Prima pagina"
+
+#: src/views/ShortcutsDialog.qml:40 src/views/viewer/DocumentViewer.qml:305
 msgid "Fullscreen"
 msgstr "Schermo intero"
+
+#: src/views/SettingsDialog.qml:83
+msgid "General"
+msgstr "Generale"
+
+#: src/views/library/BrowserPage.qml:213
+msgid "Grid"
+msgstr "Griglia"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["37821a2ffe1ed4b06de57c316ce4dff392b3c9e24d4e5dc8aa90a398d72d11fe",
+# "contextual:1d13a865454ceaac475a6fc593ba2b1aa3226ada0a7b2f502f7d460e4865e31c"]]
+#: src/views/viewer/PdfViewer.qml:387
+msgid "Hide search bar"
+msgstr "Nascondi barra di ricerca"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ebe1d6e1408177b7a6ad1cfd4f020a78b954876b52ee4f62ea1a20a6ce4c41ea",
+# "contextual:27c7ac2ed2265f25e91dc1aacc2c8bcdb36f1ff74a26fab63d1c1c446ea7fcb5"]]
+#: src/views/viewer/PdfViewer.qml:312
+msgid "Hide table of contents"
+msgstr "Nascondi indice del contenuto"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e6d55f5f02de721294f6a904a261b82367e14acb46a25cffb0bd38ae0757103a",
+# "contextual:08243498e7e0a1fa22bd8bce1fe0adb864b32c045134529229a6e43ae05efdb4"]]
+#: src/views/ShortcutsDialog.qml:78
+msgid "Last Page"
+msgstr "Ultima pagina"
+
+#: src/views/library/BrowserPage.qml:204
+msgid "List"
+msgstr "Lista"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a01c5015255664a85831004d9cef9b8c8a056dd8e9bc2388cff1d2a3ef47d92e",
+# "contextual:495dac22d3c4eb24c361d317388b14a6e1cc206f41852f40c29eb12f51ed1fb9"]]
+#: src/views/viewer/DocumentViewer.qml:195
+msgid "Move Left"
+msgstr "Muovi a sinistra"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f76a5c4d4c3a887a51f79b95e3b9a7ca3063aa30413be205609b134a8e9c09ee",
+# "contextual:289f0689107565e8f731acf5db894a6a1d3c1220d457250aba931cc155bcdd8d"]]
+#: src/views/viewer/DocumentViewer.qml:208
+msgid "Move Right"
+msgstr "Muovi a destra"
+
+#: src/views/viewer/DocumentViewer.qml:126
+msgid "Nothing here"
+msgstr "Non c'è niente qui"
+
+#: src/views/library/BrowserPage.qml:467
+msgid "Nothing here!"
+msgstr "Non c'è niente qui."
+
+#: src/views/library/LibraryMenu.qml:19
+msgid "Open Location"
+msgstr "Apri posizione"
+
+#: src/views/viewer/DocumentViewer.qml:127
+msgid "Open a document file to view it"
+msgstr "Apri un file documento per visualizzarlo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6dbffce0591a6a0a5679299f1e4a5129107f9b9b4c499b1f668e993036cf0bbf",
+# "contextual:a4ae5144c101128865cea40b0e685f46c578192b2ea5d57e2b6d884eef2e5cf3"]]
+#: src/views/library/BrowserPage.qml:116
+msgid "Open a recent document to continue reading where you left off."
+msgstr "Apri un documento recente per continuare da dove hai interrotto"
+
+#: src/views/library/BrowserPage.qml:308
+msgid "PDFs"
+msgstr "PDF"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["750128df5dd505dd857ec5aa389a1cd0a2f3ce9f3ef74aa567e98f5c5da9c505",
+# "contextual:34cf123a6cde420c85c3ff4293187aba0af31a5965f93848a0ddd43cbd93dfd8"]]
+#: src/views/viewer/PdfViewer.qml:157
+msgid "Page %1"
+msgstr "Pagina %1"
+
+#: src/views/SettingsDialog.qml:100
+msgid "Previews"
+msgstr "Anteprime"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f9a598daeda06fa286b99e3b560fe013d0c8ee9aade9fb13a44ba3c7d46c2175",
+# "contextual:dd252b2bdd28a9e1c2af44a66385a622916c0db8ff260ae6083f8208fd5773d1"]]
+#: src/views/ShortcutsDialog.qml:33
+msgid "Reader"
+msgstr "Lettore"
+
+#: src/views/SettingsDialog.qml:69
+msgid "Remove"
+msgstr "Rimuovi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["55b0f70b6858e081198ab06b93989a6e0b0f6c324c710a441ea202f60dcf3179",
+# "contextual:cdde217c2a031e0ecd4402443f448cd53aed830307b3836956cbb713948c6e04"]]
+#: src/views/viewer/PdfViewer.qml:348
+msgid "Save Changes"
+msgstr "Salva modifiche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["15910e265a5d3cfc959e66837e069697c502c14f3480e4eb9eb1984084f7b292",
+# "contextual:c4797d433988d3cd41e5dcbc30e1b2dd20fc02cf84f149d6dc8a9ed64179d5c0"]]
+#: src/views/ShortcutsDialog.qml:93
+msgid "Search"
+msgstr "Cerca"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ba2dd94c7f402e84e3c9f3326d453a521d7e911478ef4b3bda4b959b3382a730",
+# "contextual:1d13a865454ceaac475a6fc593ba2b1aa3226ada0a7b2f502f7d460e4865e31c"]]
+#: src/views/viewer/PdfViewer.qml:387
+msgid "Search in document"
+msgstr "Cerca nel documento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7aadad7564f946a975eb3ec97308b88e379d8a8d570e97dd722bfef9580eabeb",
+# "contextual:df4505e9e0db1f12c2892c8e6bc18f365dc0f09b62c4db4435aa61d03a09155d"]]
+#: src/views/library/BrowserPage.qml:280
+msgid "Search..."
+msgstr "Cerca..."
+
+#: src/views/library/BrowserPage.qml:340
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: src/main.cpp:40 src/main.qml:19
+msgid "Shelf"
+msgstr "Shelf"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab8bb55521b6be01c41572026ae3a03f10e473391400d0db0196abe6f1eb87f4",
+# "contextual:b8934368cb25a7453803c647c9c82a24850335e9cdec64b4b6eede61ca95049c"]]
+#: src/views/viewer/EpubViewer.qml:33
+msgid "Shelf does not currently provide an EPUB reader."
+msgstr "Attualmente, Shelf non fornisce un lettore di file EPUB."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46e978d0c19397c7d0318f6440950c15e046f5841a0feb03c35fdc68e1dfc68a",
+# "contextual:fb67c0e2d24d5eb50c406ad565fa062275d73f25e204a45963c63cb08c179b86"]]
+#: src/views/ShortcutsDialog.qml:26 src/views/library/BrowserPage.qml:333
+#: src/views/viewer/DocumentViewer.qml:314
+msgid "Shortcuts"
+msgstr "Shortcuts"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ca58b09d17b64a1f6bcc068d0ea437c8c48eefc517cc79deaf003cc73797801",
+# "contextual:657750b33dcf067ac2a4d34222f0742dd92ea4fb07cd894523bc579c419505a0"]]
+#: src/views/library/BrowserPage.qml:297 src/views/library/BrowserPage.qml:376
+msgid "Show"
+msgstr "Mostra"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["114686bf084a4a5f224c3e3748eb141be8d8649efd3686485a1dd975ceb5e2cd",
+# "contextual:27c7ac2ed2265f25e91dc1aacc2c8bcdb36f1ff74a26fab63d1c1c446ea7fcb5"]]
+#: src/views/viewer/PdfViewer.qml:312
+msgid "Show table of contents"
+msgstr "Mostra il contenuto del indice"
+
+#: src/views/library/BrowserPage.qml:240
+msgid "Size"
+msgstr "Dimensione"
+
+#: src/views/SettingsDialog.qml:141
+msgid "Sources"
+msgstr "Fonti"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bf2845b175ddf295383aa6a32bff716eae30744c9057fd57b6c74c9876568c4a",
+# "contextual:bca9d07d611b1f4c6574095ef07286053a4ad58b6874c0d45ef70c8477e325cd"]]
+#: src/views/SettingsDialog.qml:124
+msgid "Text Detection"
+msgstr "Rilevamento del testo"
+
+#: src/views/library/BrowserPage.qml:224
+msgid "Title"
+msgstr "Titolo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["750128df5dd505dd857ec5aa389a1cd0a2f3ce9f3ef74aa567e98f5c5da9c505",
+# "contextual:ec51b8249761a4992d886c42235dd358e74f59de1267ef0716b9c09b6b78ff92"]]
+#: src/views/library/BrowserPage.qml:184
+msgid "p. %1"
+msgstr "Pagina %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["47223bc6b320c7abdebe8784d41cf68d440dfe51170a85a41596966fd1b6cfac",
+# "contextual:7b3407ad723afa6d8bd58e13701651edbd64b30fd1d6a1aa4df452408539ad07"]]
+#: src/views/library/BrowserPage.qml:183
+msgid "p. %1 / %2"
+msgstr "Pagina %1 / %2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["118e6e84321092061325b12402385d11f80f7e1bca1675723c1d2bcd97ace7c6",
+# "contextual:9de81dfa32087bb08414406db96788e74c47d22f09789f286335000dd43b6ba1"]]
+#: src/main.cpp:44
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
+
+#, kde-format
+#~ msgid "Peruse Developers"
+#~ msgstr "Gli sviluppatori di Peruse"
+
+#, kde-format
+#~ msgid "Favorites"
+#~ msgstr "Preferiti"
+
+#, kde-format
+#~ msgid "Downloads"
+#~ msgstr "Scaricamenti"
+
+#, kde-format
+#~ msgid "Documents"
+#~ msgstr "Documenti"
+
+#, kde-format
+#~ msgid "Collection"
+#~ msgstr "Collezione"
+
+#, kde-format
+#~ msgid "Tags"
+#~ msgstr "Etichette"
+
+#, kde-format
+#~ msgid "Add date"
+#~ msgstr "Aggiungi data"
+
+#, kde-format
+#~ msgid "Creation date"
+#~ msgstr "Data di creazione"
+
+#, kde-format
+#~ msgid "Format"
+#~ msgstr "Formato"
+
+#, kde-format
+#~ msgid "UnFav it"
+#~ msgstr "Rimuovilo dai preferiti"
+
+#, kde-format
+#~ msgid "Info"
+#~ msgstr "Informazioni"
+
+#, kde-format
+#~ msgid "Share"
+#~ msgstr "Condividi"
+
+#, kde-format
+#~ msgid "Select"
+#~ msgstr "Seleziona"
+
+#, kde-format
+#~ msgid "Save as"
+#~ msgstr "Salva come"
+
+#, kde-format
+#~ msgid "Open with"
+#~ msgstr "Apri con"
+
+#, kde-format
+#~ msgid "Go to Folder"
+#~ msgstr "Vai alla cartella"
+
+#, kde-format
+#~ msgid "Toggle sidebar"
+#~ msgstr "Attiva/disattiva la barra laterale"
+
+#, kde-format
+#~ msgid "Open"
+#~ msgstr "Apri"
+
+#, kde-format
+#~ msgid "Filter..."
+#~ msgstr "Filtro..."
+
+#, kde-format
+#~ msgid "Add new sources to manage your documents."
+#~ msgstr "Aggiungi nuove fonti per gestire i tuoi documenti."
+
+#, kde-format
+#~ msgid "Open file"
+#~ msgstr "Apri file"
+
+#, kde-format
+#~ msgid "Add sources"
+#~ msgstr "Aggiungi fonti"
+
+#, kde-format
+#~ msgid "Tag"
+#~ msgstr "Etichetta"
+
+#, kde-format
+#~ msgid "Export"
+#~ msgstr "Esporta"
+
+#, kde-format
+#~ msgid "Tags!"
+#~ msgstr "Etichetta."
+
+#, kde-format
+#~ msgid "Your tags will be listed here"
+#~ msgstr "Le tue etichette verranno elencate qui"
+
+#, kde-format
+#~ msgid ""
+#~ "Scan all the document sources on startup to keep your collection up to date."
+#~ msgstr ""
+#~ "Analizza tutte le fonti di documenti all'avvio per tenere la collezione "
+#~ "aggiornata."
+
+#, kde-format
+#~ msgid "Scan now"
+#~ msgstr "Analizza adesso"
+
+#, kde-format
+#~ msgid "Drop or open a document to view."
+#~ msgstr "Rilascia o apri un documento per visualizzarlo."
+
+#, kde-format
+#~ msgid "Browser"
+#~ msgstr "Browser"
+
+#, kde-format
+#~ msgid "Doodle"
+#~ msgstr "Doodle"
 
 #~ msgid "Fav"
 #~ msgstr "Aggiungi ai preferiti"
@@ -315,9 +566,6 @@ msgstr "Schermo intero"
 
 #~ msgid "Switch between light and dark colorscheme."
 #~ msgstr "Passa dallo schema di colori chiaro allo scuro e viceversa."
-
-#~ msgid "Shelf"
-#~ msgstr "Shelf"
 
 #~ msgid "© 2019-2023 Maui Development Team"
 #~ msgstr "© 2019-2023 La squadra di sviluppo di Maui"
