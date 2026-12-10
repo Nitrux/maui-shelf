@@ -22,7 +22,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["afff33df5ffcd57ee341bd5a363943340d16643ef564f9e24eea4e907b2bffc4",
-# "contextual:4a9ece1d16eb04cde71707de4430bd673370ea59a9b120758f6912bd95f68768"]]
+# "contextual:2f3d3e215384b2248a8f56082c359431053905ab1be4aec982bcdc2fec6bb2c4"]]
 #: src/views/viewer/PdfViewer.qml:155
 msgid "(untitled)"
 msgstr "(Sem título)"
@@ -38,7 +38,7 @@ msgstr "Adicionar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["594f8576ed3130a40bdebac711ff2f1870246f221aba5d2495cf10aee74802ed",
-# "contextual:5f6f6da9b8e436560eddc32575f0227ee00d06eccd7970eb0871c54528bc7153"]]
+# "contextual:45b08066cad71b6b5125dfe192a5849d029d57914b781963c6c0c47ac0b3bbb5"]]
 #: src/views/library/BrowserPage.qml:468
 msgid "Add sources to manage your documents."
 msgstr "Adicione fontes para gerenciar seus documentos."
@@ -46,7 +46,7 @@ msgstr "Adicione fontes para gerenciar seus documentos."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a929d4f0a71677e92b57aba37356f806836e823c5b4eb0dbf4ba3c957f157906",
-# "contextual:c2fd33a81e185d64e830ba0141f49f02d58f573a2b3b0819ab7f136d6d92b86b"]]
+# "contextual:afd6dc0488fd9c323a170926d334939fa519e92ef93aa0dd5956890e115c1447"]]
 #: src/views/library/BrowserPage.qml:308
 msgid "All"
 msgstr "Tudo"
@@ -61,20 +61,20 @@ msgstr "Analise automática"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ad1224e364bd979d5f854c78822914b0e11f402ee7497a5aea6f6ec8f2a976b2",
-# "contextual:91e31c358d5b07854af6013cf9449e39ea385f597b48487f0abbf1905039e3d6"]]
+# [["745c129c15bbabd02f10f4bb412a03ad777b77208db6fd5e85511f42d1a954c5",
+# "contextual:2cc6dfc3212fa2ad7e606709a42d7b670da218f85713080e2e7d8092d265721b"]]
 #: src/views/SettingsDialog.qml:87
 msgid ""
 "Automatically rescan document sources while Shelf is open to keep your "
 "collection up to date."
 msgstr ""
-"Rescaneia automaticamente as fontes dos documentos enquanto o aplicativo "
-"está aberto para manter sua coleção atualizada."
+"Reescane automaticamente as fontes dos documentos enquanto o aplicativo está"
+" aberto para manter sua coleção atualizada."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0a65c000ecfa15a412b58d42e28efeca7263537c04223ae0b1fa5d593e57385d",
-# "contextual:09a0d3b43dab1482013e1588074e34bf860ac989df2690cf2f8824c5f7a9ffce"]]
+# "contextual:3ac448c6539d498b870f352bd43b0acf0f84ded692266459d1014edc64b98f0a"]]
 #: src/views/viewer/DocumentViewer.qml:238
 msgid "Back to browser"
 msgstr "Voltar para o navegador"
@@ -90,23 +90,23 @@ msgstr "Navegue e visualize seus documentos."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["059e0bf3071b456127f1f81dd8afe1c05a74c90d5a0b1e0a105d812027e2ca6d",
-# "contextual:3892cc49744aa525a9a0156e6d9397d9fcaa8e036a024ac7c723ea778863175b"]]
+# "contextual:7786a19b3ea6f5e68c35d5aa3671e390cccc657265b2caebeee12598c356ad2e"]]
 #: src/views/viewer/PdfViewer.qml:272
 msgid "Case sensitive"
 msgstr "Case Sensitivo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e95168d3c25a1388d9e160655b136096507eeda5133c52e41241c3ff36c06599",
-# "contextual:461aea546cf70ede67b02f91e5aae6f0ddf7f0a5d4c67333bfecbeabd90b4993"]]
+# [["750733a7271b353ecc803a4357d4c7b925af0bf59758e20f479a849a02c1f87a",
+# "contextual:a7d7830e348b8b1fc4b77bfd249403df20a8b1007f2d30dc2ff0da26dd38ea31"]]
 #: src/views/library/BrowserPage.qml:122
 msgid "Clear All"
-msgstr "Limpar tudo"
+msgstr "Limpar Tudo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ba1225ee0ddfd2970850b9fc207953dabc02f88161938c1622a245c885c0d6cd",
-# "contextual:02768911d37019743374b01d5b8e0e8cbfe3173ba4caa460ac9adf14856bdda2"]]
+# "contextual:799f3c775609c834c9e77aebd970ca44c93a8510105d1ff1d6138ccebc4ce2c7"]]
 #: src/views/viewer/PdfViewer.qml:143
 msgid "Close sidebar"
 msgstr "Fechar barra lateral"
@@ -118,18 +118,18 @@ msgstr "Histórias em quadrinhos"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5fc119964393a6600f5a9687fbf83e75a63a2ea76fa451cabd9853497048a5c3",
-# "contextual:4b12754fabde8385f9eaf822ae47dcce697e422162de1a0ddb8f073560fb12f5"]]
+# "contextual:f0dad1e7a6a53ee77d07e65a0a3928ad5edd2a76d211132f1fee4592a14727cb"]]
 #: src/views/viewer/PdfViewer.qml:136
 msgid "Contents"
 msgstr "Conteúdo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["658006ab74d09dd43c8e0104c2938a00eef0e144e40d1a1e6889c778efe82ab9",
-# "contextual:0ef72bd853d11a966eb1790bbbed1da354d29b7fe76be378ac1ec6734b367afc"]]
+# [["30583dd3c2edae20d8f80634cc03f7f1f79515bc5cc462a37bfebbdd5b1543da",
+# "contextual:192b105d6da42ccdccbc66bdac5934db5f01b0d6bedb9e89bb591257d8b68388"]]
 #: src/views/library/BrowserPage.qml:115
 msgid "Continue Reading"
-msgstr "Continuar lendo"
+msgstr "Continuar Lendo"
 
 #: src/views/library/BrowserPage.qml:232
 msgid "Date"
@@ -138,7 +138,7 @@ msgstr "Data"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8b19518ff49b2e29b07838e572247a491b4c344d3f6eab61985585d29d06aae6",
-# "contextual:7f46a3e34c40c8e644409bc8769330b572fdd6a5a0e4f55dc20a1100f0f5968a"]]
+# "contextual:6b84ebb8862051bb7ac1ddcafadf64d44a0b0eb970d2e4072cfd83c48fd0c753"]]
 #: src/views/library/LibraryMenu.qml:29
 msgid "Delete"
 msgstr "Excluir"
@@ -157,16 +157,16 @@ msgstr "Exibir visualizações em miniatura."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d6bd8c0aeee80fedb2dbf05c973100c3db04be90c072a88572533f2684131a36",
-# "contextual:5b2ddcc5eae4ae649b5985a02f4cb063032cbfb29405d4cf6c91484ce44918be"]]
+# [["cf4279e00d074e4c283a383f6c138722883af7eb9e7161daae1e6f7993858cf1",
+# "contextual:bbe1ef290de3d54e62952d9cb62b54aff07840e106f7d40f5e943c9c21447134"]]
 #: src/views/ShortcutsDialog.qml:56
 msgid "Document"
-msgstr "Document"
+msgstr "Documento"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f43660c483b8785ee4f3fed8b39433d7fed65bdd7f9e3f595ae2af6a8f6b91d9",
-# "contextual:ef8a46b6fc37407eaffb921a0cbbb77f5c0818f1fca66d77c890a4b84447c32b"]]
+# "contextual:054c9c5a6add3eef84870567ce9635dcc334b14229db6acc0abd8ef5e06b770f"]]
 #: src/views/viewer/EpubViewer.qml:32
 msgid "EPUB support is unavailable"
 msgstr "Suporte para EPUB não está disponível."
@@ -174,39 +174,37 @@ msgstr "Suporte para EPUB não está disponível."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6d0699f5f8c4f5bbfe51c84c374ebcb01c6ec805ccff0beefef24fa75d87248f",
-# "contextual:c2fd33a81e185d64e830ba0141f49f02d58f573a2b3b0819ab7f136d6d92b86b"]]
+# "contextual:afd6dc0488fd9c323a170926d334939fa519e92ef93aa0dd5956890e115c1447"]]
 #: src/views/library/BrowserPage.qml:308
 msgid "EPUBs"
 msgstr "EPUBs"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8083705a9866036a5954abafde9e440812cf83ce35a75aff8d989a93649601eb",
-# "contextual:9546e8abe7ed7b9e23ef91b1fa399224aa1e504433a7e6f042dfb1aea9394ac9"]]
+# [["5e40128add348566edfa353af86b23f9ac5f574aedb0cdbd62a8b9f5b3c2fb83",
+# "contextual:f84364b4701101d20b9508f934d1204e3fabee381c2fbbb55c14a641e1191e2c"]]
 #: src/views/SettingsDialog.qml:128
 msgid "Enable OCR"
+msgstr "Ativar OCR"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8083705a9866036a5954abafde9e440812cf83ce35a75aff8d989a93649601eb",
+# "contextual:72a5a36496da1203b4f93132cfac76d44dbc07abc498ab50ae5e594ba37b26e9"]]
+#: src/views/SettingsDialog.qml:129
+msgid ""
+"Enable optical character recognition when supported by the document viewer."
 msgstr ""
 "Ative o reconhecimento óptico de caracteres quando o visualizador de "
 "documentos o suportar."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ad1224e364bd979d5f854c78822914b0e11f402ee7497a5aea6f6ec8f2a976b2",
-# "contextual:5dbc9e24488bfbd2bc54cd84c698f733d54986cf4427ea11b5617f16f0b49176"]]
-#: src/views/SettingsDialog.qml:129
-msgid ""
-"Enable optical character recognition when supported by the document viewer."
-msgstr ""
-"Rescaneia automaticamente as fontes dos documentos enquanto o aplicativo "
-"está aberto para manter sua coleção atualizada."
-
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["9e705073402798582ba7021cf5e53420131368d43aa17c1dbec9626d911bcbf4",
-# "contextual:8a81c109d12c278bb67e3c9bf474ba9804fa4223f5ff85de5982446eb358ece6"]]
+# [["71343b830047f34ef32bf92e18a52a54917d49d1a22b8db613ab6a9e62157e94",
+# "contextual:dbde30a136adb587e5055de79ddea68e400d66f59619c2bd7ad16abdbf291f11"]]
 #: src/views/ShortcutsDialog.qml:63
 msgid "First Page"
-msgstr "Primeira Página"
+msgstr "Página Inicial"
 
 #: src/views/ShortcutsDialog.qml:40 src/views/viewer/DocumentViewer.qml:305
 msgid "Fullscreen"
@@ -223,26 +221,26 @@ msgstr "Grade"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["53441376a924ec66fd957dcb95f43e001e9943e1ff89c9c734b4bff3df57a069",
-# "contextual:a8b23ad5a5530c20bae6a0a9058c896ce3d731e37b0609a69b8ce8f5ed53d825"]]
+# "contextual:f8e385b6454f313a3a99efe09416a01204ec8df203186a5d5cc3a0ff29f8f876"]]
 #: src/views/viewer/PdfViewer.qml:387
 msgid "Hide search bar"
 msgstr "Esconder barra de busca"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e10d52ac18300db776cdb963fac921f5ae482487aeff917de3c41036634487d1",
-# "contextual:fa7c871796624ad9cb22c5c871b2aed5802f53b113f30991fe0197f79a002851"]]
+# [["2e56cac76bd33c8851db00936b20a83882be60093d33d3d32086d93bc3265626",
+# "contextual:f2401754ec79883864d6f301787ff0078c258c6e539b5ff1a66be18a7272d036"]]
 #: src/views/viewer/PdfViewer.qml:312
 msgid "Hide table of contents"
-msgstr "Esconder índice"
+msgstr "Ocultar índice"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["77ee236c2722c3c8f2f0b75c2efbf6bb528c01f646093232bebcc9276e234201",
-# "contextual:7a7095f8f4965082462a6329ee05d717e58cce16d139faecbf9d28b861181ddd"]]
+# [["d4dd162d2f2d4266b7fdb04ad1dbcd1b59ae121303bf769b7476b32c715d5828",
+# "contextual:13b65bb253cae8724b9bc89c7d65ee869bce7fe118464d6c6747faca5ba737b6"]]
 #: src/views/ShortcutsDialog.qml:78
 msgid "Last Page"
-msgstr "Última Página"
+msgstr "Página Última"
 
 #: src/views/library/BrowserPage.qml:204
 msgid "List"
@@ -250,19 +248,19 @@ msgstr "Lista"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["34be91afda13e4e7852a1f19ca89d9ed7572b68478c63189536ee1b2d36eb05b",
-# "contextual:ffda0468a84fcedbb2f57abeeb8d41a4583c8ef478bc080f339859ae144215a4"]]
+# [["af7c8e3a4ad6b660fb2656e33b8be1515dd007f6f3207f352ccd10dfe8cb850f",
+# "contextual:cea7ea87d3e0cb661541ebc380155fbf34d15deabef47b0fb5d2bf59ca7cef4f"]]
 #: src/views/viewer/DocumentViewer.qml:195
 msgid "Move Left"
-msgstr "Mover para a esquerda"
+msgstr "Mover para a Esquerda"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["da62c64c2f50837921fb93471176a74a26ec5f0efa130881741d532196a5dbd4",
-# "contextual:2c10d4d642189f77e2447c17c6b8673273494c086e4b71f05da1b9fd06d8edaf"]]
+# [["50e43a6f66f885d2ba49fb7b26f3f96502d1c3dcb3df654e74602036ae665718",
+# "contextual:e7bb0351c06325862aa1a59c11c9c4489595b653eec5c1b56720fe60f639c4f2"]]
 #: src/views/viewer/DocumentViewer.qml:208
 msgid "Move Right"
-msgstr "Mover para a direita"
+msgstr "Mover para a Direita"
 
 #: src/views/viewer/DocumentViewer.qml:126
 msgid "Nothing here"
@@ -282,11 +280,11 @@ msgstr "Abra um documento para visualizá-lo"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["636d8d142861f6cecb68742c96c21aa320b87a8250bf7593ab5065f7b8fd5d6d",
-# "contextual:4f88bbc6fa9c630d83c1bdbc434195c6659580bea7f3ef8c7507255ca98bf2ce"]]
+# [["d99b50a71ff45f2d088d8edf523e28f71676b5571f94b34de50543d0441e839d",
+# "contextual:e15a3ee514f823783d83fc35d32065bb49ca2c3d5b5150e7f36cbad834ca5f8e"]]
 #: src/views/library/BrowserPage.qml:116
 msgid "Open a recent document to continue reading where you left off."
-msgstr "Abrir um documento recente para continuar onde parou"
+msgstr "Abra um documento recente para continuar lendo onde você parou."
 
 #: src/views/library/BrowserPage.qml:308
 msgid "PDFs"
@@ -295,7 +293,7 @@ msgstr "PDFs"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7031587c228c1ce7afea1281c26a179c5d17f953dd10c015ae154197492ccef8",
-# "contextual:33c9382905da5b280e9fc44391b1e204a7f24bcb41b596134e5d24bc51b9f5b8"]]
+# "contextual:6c4dba993b728220a96817a3a2e8afa723b6cc1b1ea03b5e752b9e399cddbe44"]]
 #: src/views/viewer/PdfViewer.qml:157
 msgid "Page %1"
 msgstr "Página %1"
@@ -307,7 +305,7 @@ msgstr "Visualizações"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["35acffea7fe8cc60b303a683591475f6e627640195cc068af55e761bb98d7e8d",
-# "contextual:04eecdade8588e9e3ca0c32772e6ba8ffc371edab875762d64ec11473f65f723"]]
+# "contextual:7101b22cc4503905e0c9617714b0b2f25127b700fdac941c3e67a30f24a8f5bd"]]
 #: src/views/ShortcutsDialog.qml:33
 msgid "Reader"
 msgstr "Leitor"
@@ -318,16 +316,16 @@ msgstr "Remover"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7368658c96c460d09d7e495c3aa569b9de9990d45c3eecfda6e42d65953bb004",
-# "contextual:6da17ab5f2ca1b885e31bc001c1b1475c58b54f2a89f96f84381aec839b07966"]]
+# [["d5060516d6c6def9606204f1ffbf2ec4905a3eb4e9ec7834eda136a96e1c5187",
+# "contextual:cfe26f70da1c4afb0139eba1c27caa58495ba5fbc32e88d0cce0d418d0d606e4"]]
 #: src/views/viewer/PdfViewer.qml:348
 msgid "Save Changes"
-msgstr "Salvar alterações"
+msgstr "Salvar Alterações"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b893109d2a2c4d165b8018b0eb430d7dd760c07cec2e362e13c9f781a5655c63",
-# "contextual:d54ecdd0ec9a0a67ab9ae0846b79de0e24806619add24f4047ae53e4140cd69c"]]
+# "contextual:3e01a80b03c8d82b6b12a3dc7fc8f4f68ba9234327591817358de375a1208c56"]]
 #: src/views/ShortcutsDialog.qml:93
 msgid "Search"
 msgstr "Pesquisar"
@@ -335,7 +333,7 @@ msgstr "Pesquisar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f49d328ccbfebe7a64e632da1141afeb0b6056b06e9877d749ad92a0a8f1372f",
-# "contextual:a8b23ad5a5530c20bae6a0a9058c896ce3d731e37b0609a69b8ce8f5ed53d825"]]
+# "contextual:f8e385b6454f313a3a99efe09416a01204ec8df203186a5d5cc3a0ff29f8f876"]]
 #: src/views/viewer/PdfViewer.qml:387
 msgid "Search in document"
 msgstr "Pesquisar no documento"
@@ -343,7 +341,7 @@ msgstr "Pesquisar no documento"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d0839a3c335a6836771e977f1a8fc47d2526f0f743ee313dd715b56deae5f177",
-# "contextual:afa8b8abaf1f8963053d81c92a25a8d1eaffb2f4844e816f62757a439cf2c51e"]]
+# "contextual:ff3b594e6ea0a6f2ebae435439b29ff17664f14fd4b27f59cd25d15da2800e88"]]
 #: src/views/library/BrowserPage.qml:280
 msgid "Search..."
 msgstr "Pesquisar..."
@@ -358,16 +356,16 @@ msgstr "Shelf"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3100f5e25b96de238da71c5f61b3d5d6ab9dc4bb8a97dd5fbd8b5cbbe8004979",
-# "contextual:526dc9d0628c1b8852dcaef72f6b1184c353cc446a2b8085064d73fe909e5800"]]
+# [["6d977c00b8f9ac900faf33acaf401818fff62daffc4fff4f766123e46ed929f6",
+# "contextual:8dab0bec46e8c0087b5ee111532180bb40a4c4a04ea5d48a18425e15368f0af0"]]
 #: src/views/viewer/EpubViewer.qml:33
 msgid "Shelf does not currently provide an EPUB reader."
-msgstr "Atualmente, o Shelf não fornece um leitor de EPUB."
+msgstr "Atualmente, o Shelf não disponibiliza um leitor de EPUB."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4f30b1f869e56fcbbfdc4be75316279460f42613dbfe821bfc663958612c4f18",
-# "contextual:7ce25e7e67901638c3930307774511444482625260e1e6d520a5e2cdfb687797"]]
+# "contextual:4587d721231126a036d1fdb80f8a467ae99f67c3649bf672915f4b9db34ff25b"]]
 #: src/views/ShortcutsDialog.qml:26 src/views/library/BrowserPage.qml:333
 #: src/views/viewer/DocumentViewer.qml:314
 msgid "Shortcuts"
@@ -376,7 +374,7 @@ msgstr "Atalhos"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5c492f37a63f6e931b6c5cda3097586fd6f14f3f87a1facb851912291241cf46",
-# "contextual:480a4a16d269ced93c54488f975939012243aa656d2344ecde52a709995a6a1f"]]
+# "contextual:c0589ffcffaa7ed59e88f441d6cca7ff70f97ed04e03189305263c829999814d"]]
 #: src/views/library/BrowserPage.qml:297 src/views/library/BrowserPage.qml:376
 msgid "Show"
 msgstr "Mostrar"
@@ -384,7 +382,7 @@ msgstr "Mostrar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d5b19242744fd091fd0151ee0cd743d3db2645c07e775bd28b1453a70e6b7c0b",
-# "contextual:fa7c871796624ad9cb22c5c871b2aed5802f53b113f30991fe0197f79a002851"]]
+# "contextual:f2401754ec79883864d6f301787ff0078c258c6e539b5ff1a66be18a7272d036"]]
 #: src/views/viewer/PdfViewer.qml:312
 msgid "Show table of contents"
 msgstr "Mostrar índice"
@@ -399,11 +397,11 @@ msgstr "Fontes"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["dc37fbb3a281070e5c31e88e3b5d051048d11b400e0f844386a061178cdf2300",
-# "contextual:4a8136e837db1987f29448b6e444a7f56e274c3558017b37eb858ff99813b28f"]]
+# [["be466c65d710befc54df5a110db0af616f3fb8a0127f8065f7e83a1a06d97fd5",
+# "contextual:b5b2bdb83cce146ab2e19894b7f904f8cc2180d284236628f32215f58a65c4bd"]]
 #: src/views/SettingsDialog.qml:124
 msgid "Text Detection"
-msgstr "Detecção de texto"
+msgstr "Detecção de Texto"
 
 #: src/views/library/BrowserPage.qml:224
 msgid "Title"
@@ -412,7 +410,7 @@ msgstr "Título"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9424b5a6defbdd1a08986f53ee067518a7859294d6a8a6c71b6aeb705491c762",
-# "contextual:3cb8e02933f2a883bc4f2ba5574a92a4fb6c947339e07ad5b79be691dda69c60"]]
+# "contextual:6636c37332557f54d48b8863ce65b5909290113dc6eac4ed77fe9c2c8be6afa6"]]
 #: src/views/library/BrowserPage.qml:184
 msgid "p. %1"
 msgstr "p. %1"
@@ -420,7 +418,7 @@ msgstr "p. %1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a4531830aded4e8bca1742afc3869bdc71d86e84e78c4ff35ca8f7194b435afc",
-# "contextual:dc5faf9eb91f3021c693073190241586860566dc686a12ee89d0583aa5752914"]]
+# "contextual:3a662f0c0f6bbae4e44e5afaff78d6e32d5139b74b239e812851b58e50c1fc83"]]
 #: src/views/library/BrowserPage.qml:183
 msgid "p. %1 / %2"
 msgstr "p. %1 / %2"
@@ -428,7 +426,7 @@ msgstr "p. %1 / %2"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["af48b569bcfd3822bc8faf76f2375d30b38b5f01908dba26f8726af1e25d0adb",
-# "contextual:f0ed3364dba59e48070ba44778e74affd5887c32cac57a115eeee607f2441ed9"]]
+# "contextual:d1786561b9a8ffac4e159c76382d4f0118afb790c0274b9c9dbf5fa4e572e4bc"]]
 #: src/main.cpp:44
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Criado pela Nitrux | Construído com o MauiKit"

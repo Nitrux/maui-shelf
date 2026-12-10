@@ -22,7 +22,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["91315b982b048d4ee58dc433ade2f57d8ada9066308109c48d0a83443f0b0b37",
-# "contextual:7525f3831c48c35a86a58d38341eb96ba93284187aa68202c626aa5046d2bb67"]]
+# "contextual:0419db7c31491c11f258585269963651b06a9afceed9364ebf2d2acbc2f7088d"]]
 #: src/views/viewer/PdfViewer.qml:155
 msgid "(untitled)"
 msgstr "(未命名)"
@@ -38,7 +38,7 @@ msgstr "添加"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["27098983aab6dfd687e91ee6313e12b93b972836bba1c35ff7362c9c90f476c6",
-# "contextual:cc7fc996dd0f5c0ada718c5fa63daa233e18201eb26a93b4c9871cbf716d8ccb"]]
+# "contextual:e02912340224614dd4dc7e416a98f9fa29a5e6e82135ece6059ae8f9cb066cd9"]]
 #: src/views/library/BrowserPage.qml:468
 msgid "Add sources to manage your documents."
 msgstr "添加来源以管理您的文档。"
@@ -46,7 +46,7 @@ msgstr "添加来源以管理您的文档。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5c55a67935af8f4508ba05d6d81c9eb240a2ea0ba886d8428b985e305470da3f",
-# "contextual:69c53c04082b2cb2dc33510ea8f7379b20859dd56aaa7ca9d44e0f617c765535"]]
+# "contextual:33fefc1c8fa9f4b16efee0b6a648bac2adb99cb35587cc4c467faa4e4977303f"]]
 #: src/views/library/BrowserPage.qml:308
 msgid "All"
 msgstr "全部"
@@ -61,18 +61,18 @@ msgstr "自动扫描"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4a5eff5fa5994d3176d1f8234d6c65b63dfb84ca609ae24d7be91b25109ae0ed",
-# "contextual:ee258dcfa311bcac6346cc76b1209f7a9972f91a85ecb3c35f3323d67d6486b8"]]
+# [["9ad3455a5ec5758e287a7d460d9610cfb8f4710e2ffe312f9d7abb122f51c0c3",
+# "contextual:34a0272b3ea0c640a2b3dec2b77784ec42878d31ae2fed8842b5edf92b8eb0f6"]]
 #: src/views/SettingsDialog.qml:87
 msgid ""
 "Automatically rescan document sources while Shelf is open to keep your "
 "collection up to date."
-msgstr "在文件管理器打开时，会自动重新扫描文档来源，以保持您的收藏集最新。"
+msgstr "在文件管理器打开时，自动重新扫描文档来源，以保持您的收藏内容是最新的。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2086a119e4cd935db99a1313a5b8b5a5073d481a3702770089c546f6b4ca4c89",
-# "contextual:2b1cd73d8c1ffed18710f4913c630faa8e1633396e36c141e5a3a3a5d5503691"]]
+# "contextual:c0bfdf8fa7577ba3e292355f65d06da26dc8e4e6857f16d5da11fe8e94b15b3a"]]
 #: src/views/viewer/DocumentViewer.qml:238
 msgid "Back to browser"
 msgstr "返回浏览器"
@@ -88,7 +88,7 @@ msgstr "浏览和查看您的文档。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8c7e3447ec67023e1d9a934eafb046b343c78d4797cdfd705f65e6ff371a4295",
-# "contextual:948d1493da4143acc9e65f30daed29061a34f6647b6210d5108511ef82ff8249"]]
+# "contextual:56b67db2e2a8d6af673ee2ac924c0433247ac2137b15c8b1b871f88c06d03046"]]
 #: src/views/viewer/PdfViewer.qml:272
 msgid "Case sensitive"
 msgstr "区分大小写"
@@ -96,7 +96,7 @@ msgstr "区分大小写"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["55f1033fab69984267136ea40166c5b9c59286af0d1de3ca8e98300816fd2337",
-# "contextual:27b0ff39d32cdbccc9b953f772fbf2a31566ab24072f2abb1942b0cac41db41a"]]
+# "contextual:f3a34373e06c1e36f25b6566ed0471a53c9b82f736dff12407d76a31beb498b5"]]
 #: src/views/library/BrowserPage.qml:122
 msgid "Clear All"
 msgstr "清除全部"
@@ -104,7 +104,7 @@ msgstr "清除全部"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["623a7d6abde41e17376e66b7ecc85d76e41a0109025ceb5d987a61ac17c216fa",
-# "contextual:025bbc6ea6102c36a9d6f4941a53dd44db3abeb8ab6b25b97741f8bd5a9dcf6c"]]
+# "contextual:5927d9c5c4c4ee250148f232995b8ef9f9640527661d471163bb6469eeb0ffe3"]]
 #: src/views/viewer/PdfViewer.qml:143
 msgid "Close sidebar"
 msgstr "关闭侧边栏"
@@ -112,7 +112,7 @@ msgstr "关闭侧边栏"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8447fb0532d16687bebe7947f907803697130be1fd667f3d938626dbae1d2250",
-# "contextual:69c53c04082b2cb2dc33510ea8f7379b20859dd56aaa7ca9d44e0f617c765535"]]
+# "contextual:33fefc1c8fa9f4b16efee0b6a648bac2adb99cb35587cc4c467faa4e4977303f"]]
 #: src/views/library/BrowserPage.qml:308
 msgid "Comics"
 msgstr "漫画"
@@ -120,7 +120,7 @@ msgstr "漫画"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["52daa71ebc31058156b21dc21c01ed18eb4e9a723749259cacd1558afe32dfea",
-# "contextual:305eea92c4eaf0626ecf336fb7ad353ef1019b567d2a34cbee22e488090e43d6"]]
+# "contextual:80a09929c1216a22f13aba2f44f26aa0c220015480ce865fee863be9bc238eec"]]
 #: src/views/viewer/PdfViewer.qml:136
 msgid "Contents"
 msgstr "目录"
@@ -128,7 +128,7 @@ msgstr "目录"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4ec2a77b1ae3ba08753b5c02920f12189e3142329430ea10052dcc2d9e78c487",
-# "contextual:236b36b959eacdaf424acdb4595a95ca9d43c63b8f10e5ea95a0f50bcfbfe7c0"]]
+# "contextual:8ab4a88410bdee83629c4d29b5568aa603840be92168c9e22e87bdd97027379c"]]
 #: src/views/library/BrowserPage.qml:115
 msgid "Continue Reading"
 msgstr "继续阅读"
@@ -140,7 +140,7 @@ msgstr "日期"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
-# "contextual:b6c2e6ad50807a5c3c7ecd978049ef997d8487f04e19aeda3e56d551a9c5898e"]]
+# "contextual:33ea086469ad86862a882aac08a6bb81a5fa93feb2231ba99502cf5a354c65dd"]]
 #: src/views/library/LibraryMenu.qml:29
 msgid "Delete"
 msgstr "删除"
@@ -156,7 +156,7 @@ msgstr "开发人员"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3cf0f74bf7efef582143b26defc6e118a7e5de3f4e25f5983d0bf94e6e70f79d",
-# "contextual:0c809731a13c2792d4fbaaaa269cdd94dbd37baa71c19b354dc8a3469faa358d"]]
+# "contextual:24a92ba6b69bb971da9780f41073014497ba06338942b9ac4f2982f9c2aad465"]]
 #: src/views/SettingsDialog.qml:101
 msgid "Display thumbnail previews."
 msgstr "显示缩略图预览。"
@@ -164,48 +164,48 @@ msgstr "显示缩略图预览。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2687ccdbb1d2288a8c7867ab8a17e3a70eade5d774aafd0d7eb7b12cbf8165cd",
-# "contextual:6df769ffbe45bf16f33f48b0b336110d93ef76ddd68441e7a4a096d7f9991613"]]
+# "contextual:daf697d8fea0bf524d4a0bdcdab7d795cf1effb4eabd6625f25daab5596b5ef5"]]
 #: src/views/ShortcutsDialog.qml:56
 msgid "Document"
 msgstr "文档"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3b2e831739cfbebb3be90c991db89f891d6795e03229603a46a0dbfbaf586df3",
-# "contextual:c82f5bc0255c63eec8186073a6f70f62c73b518bce679627ecf685ccb4491669"]]
+# [["91d2e4b11344c81d1cfc163430c1795b1ac04232872514493318cde19e151b92",
+# "contextual:a6dd6317d1a90cf3bc7d8961d7155b9c4921be80c7f9c4468c3cbe6ef940676f"]]
 #: src/views/viewer/EpubViewer.qml:32
 msgid "EPUB support is unavailable"
-msgstr "EPUB支持目前不可用"
+msgstr "目前不支持EPUB格式。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2a5ac92b85a5aba8633d4fb532ae0eebcb46474d00b0f77a95762b7ee9a69aaa",
-# "contextual:69c53c04082b2cb2dc33510ea8f7379b20859dd56aaa7ca9d44e0f617c765535"]]
+# [["68b41ff0f0d01914b0ae8465d38c0d82272d5e7bc0b5b9e84d2961436e86d514",
+# "contextual:33fefc1c8fa9f4b16efee0b6a648bac2adb99cb35587cc4c467faa4e4977303f"]]
 #: src/views/library/BrowserPage.qml:308
 msgid "EPUBs"
-msgstr "EPUB格式"
+msgstr "EPUB格式图书"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1d681f41b2b50155d15e8d9aac9f56f2df7d0617e840fe4b8286d3e3c206ada3",
-# "contextual:ecfc79f00f377fa3057b27991ea7d3c1a9982bf4a3c0aece260d487d809b3954"]]
+# [["f45e60459e793b95071890da69d63156aece187d4785ad2ff55a37975f2fc4f8",
+# "contextual:6e6320932f760a730e89bd8362b25632154bc9f9724cc08859ee0f68ea6bc5cc"]]
 #: src/views/SettingsDialog.qml:128
 msgid "Enable OCR"
-msgstr "启用OCR功能。当文档查看器支持时，可开启光学字符识别。"
+msgstr "启用OCR"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4a5eff5fa5994d3176d1f8234d6c65b63dfb84ca609ae24d7be91b25109ae0ed",
-# "contextual:06d80d1207e7ccefd7d43f652fb5c0b4e70ad497d102a92163518a9c99a6995c"]]
+# [["df46d26885f108c23515e90035775c51e9fda68e45743afa5768d487b17e12e5",
+# "contextual:8818d1d8d66bd8216fc4583849973685814eafa3e1beb77ec3baffec211a8f0a"]]
 #: src/views/SettingsDialog.qml:129
 msgid ""
 "Enable optical character recognition when supported by the document viewer."
-msgstr "在文件管理器打开时，会自动重新扫描文档来源，以保持您的收藏集最新。"
+msgstr "在文档查看器支持的情况下，启用光学字符识别。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["203c08e0d44ac3753a3c5b96644a6e10403bc0cbc5770b55cd1f775745a0a978",
-# "contextual:5668b944d0015489b7e97c4e883cda6b9b4ba0de81bdf5b1a75cd078beaaa4b6"]]
+# "contextual:31ddc80bfb718f1bc9b385fdda4009ff7cb89c11890f84b3d1a2813c0839ca20"]]
 #: src/views/ShortcutsDialog.qml:63
 msgid "First Page"
 msgstr "首页"
@@ -225,7 +225,7 @@ msgstr "网格"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["320115177f900a72a7b6cc6f0bd21a17e0360cae3ddb0f6b45bdb067bebb4472",
-# "contextual:c9d6a2582dc6b07149f80f66e14b5337b9cef9325521c3132c970a39c7c048b7"]]
+# "contextual:72a649348f1fbe5880842d20cf7f587f311b3dce4764ec59c6b95f90f8223188"]]
 #: src/views/viewer/PdfViewer.qml:387
 msgid "Hide search bar"
 msgstr "隐藏搜索栏"
@@ -233,18 +233,18 @@ msgstr "隐藏搜索栏"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2078e4e1dfd3b64f0fb6686a227d29f3a1bc2a9d5e77cd0bdbf8d16d55a9ba0b",
-# "contextual:8da80fcfd6dc10fd5c49eaaa6399bb4c01f63b5002c2fc90febcef0cb2dc3510"]]
+# "contextual:2ade5cd63ddb4578a62a1799fcf635673d9ce40814a65e4dcf03c476d6510f21"]]
 #: src/views/viewer/PdfViewer.qml:312
 msgid "Hide table of contents"
 msgstr "隐藏目录"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4aa79629b5625bf7acd2a295340ad45eec9e09b85f7a47eccd35d145f30e3aba",
-# "contextual:6d6d212d13c0484cee8cf4d55cad3e9c7d8eb240b32d213a478e5cffae164e62"]]
+# [["378bb0eec39fa8a29f5367634357f1c141204a6017be0c28081462f2e0f88c49",
+# "contextual:5d003cd8585a9d799cf8cf38f23309e0790ae0e381ee7ba6ca5d6243a9e15663"]]
 #: src/views/ShortcutsDialog.qml:78
 msgid "Last Page"
-msgstr "末页"
+msgstr "最后一页"
 
 #: src/views/library/BrowserPage.qml:204
 msgid "List"
@@ -253,7 +253,7 @@ msgstr "列表"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1db768f6d992b8011350100938b99819af44cf57daaf71d136449dc7844fb67d",
-# "contextual:65a6c486a128e2d8f1555957f1e58b4eca663bc9c91203b04475bc8b11db52d1"]]
+# "contextual:4e714e54fec947429a6028ed3141d5ed926b54d41524880e38c4c076a33a7dcc"]]
 #: src/views/viewer/DocumentViewer.qml:195
 msgid "Move Left"
 msgstr "向左移动"
@@ -261,7 +261,7 @@ msgstr "向左移动"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5ac956dca0c5e9e8559ce9a1e438ed72ce6636d1130429deb7b077d39327f537",
-# "contextual:bc64a00639820c37b5a09caaefc76f2f4f255b4e64d5617953278ffb31888396"]]
+# "contextual:5564c0868b8d0538b1b92781ec9487f73905a2471a73ec1c4896fa7d6dce0b38"]]
 #: src/views/viewer/DocumentViewer.qml:208
 msgid "Move Right"
 msgstr "向右移动"
@@ -277,71 +277,71 @@ msgstr "暂无内容"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d8df668097e9128dd8bdeafdca3e0102b32fd07fa1e8dfb5af875279e969a325",
-# "contextual:c4898bfff8fb7f2a83dc13ff34916f75224a7073d7f9e65be02e30fffeadbe7c"]]
+# "contextual:c1219755786182c267cd401d0ec67461ef66f7f1b2469d3ca3e998f6281321b9"]]
 #: src/views/library/LibraryMenu.qml:19
 msgid "Open Location"
 msgstr "打开位置"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["80c23efe9d174f9e46d93013c294b67564162712cbf71f35ab614805ee0ddc4b",
-# "contextual:06038c065635dfd0009244e9b6fab84352bad1133ed8f6f8bcecb07e3cd4e0fc"]]
+# [["d134178541754e4fdd243a0257755a26438652147ae018b86c4d840bac6cf245",
+# "contextual:f2d46c4ec0c81c2057cdb566ba4c987b3bb0e368411b23e89298e47766b0b0d3"]]
 #: src/views/viewer/DocumentViewer.qml:127
 msgid "Open a document file to view it"
-msgstr "打开文档文件查看"
+msgstr "打开一个文档文件来查看它"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["79c2197832f7a5f7490104bdcc718819cf79b10e863dec6c52f2c9e9ef583d2b",
-# "contextual:ad1465fc0381b06e7cbde64c2d22cf5fed6b247df4c97ce80611ca01720f560b"]]
+# [["b0b8d2aaf3d2476261825ae5d68c574b31314fbf866337a61fcdcd9df3cf04e7",
+# "contextual:20a40d21f5c7bbce306cf2f824404fa2f5f8be122008e8d7aaf8d4dc44cf1ec8"]]
 #: src/views/library/BrowserPage.qml:116
 msgid "Open a recent document to continue reading where you left off."
-msgstr "打开最近的文档，从您停下的地方继续阅读。"
+msgstr "打开最近的文档，从您上次停下的地方继续阅读。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["07b94c2997ae57809789f5442110dd1a3a07a293f2b9ddf566065463492dd475",
-# "contextual:69c53c04082b2cb2dc33510ea8f7379b20859dd56aaa7ca9d44e0f617c765535"]]
+# [["46e3b87904fad1452758bcf6ee1e0e4a9ee592e833d8367d49b47d65f10715a7",
+# "contextual:33fefc1c8fa9f4b16efee0b6a648bac2adb99cb35587cc4c467faa4e4977303f"]]
 #: src/views/library/BrowserPage.qml:308
 msgid "PDFs"
-msgstr "PDF格式"
+msgstr "PDF文件"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7220bb667ccb0daee045298f731131c43e95fd0c5ba0d95b1ec55eb7bd38a64e",
-# "contextual:50be4f05aab33f566bf58ce46c95e3cb879a61e150c58e63d1d48b6278cb148b"]]
+# [["7c3f9a711aab3c9c38532eed773580cf8472167c7acc1edec4178520542ed7dd",
+# "contextual:c540f54b360c920f74e65886e77c77abbfbca6f919858c252be7ca1b4dcb0c8e"]]
 #: src/views/viewer/PdfViewer.qml:157
 msgid "Page %1"
-msgstr "页码 %1"
+msgstr "页面 %1"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["38c4d70a21c63c17f42ddf076a22cb34ab90a1f13a4c78cdfd55a11e02485f89",
-# "contextual:add717c511570428e40b89cbaf3550c2b3648e8506b1d14fec3a0b069c3b156d"]]
+# [["13d61fea9f1749051d111b55aec36b315ea6729576e78b3cb29c5e17d7da2d2f",
+# "contextual:4f6893b7410f30ae09ca67ba93ab359b152fce29f86ae2d3076e5b306eea43ef"]]
 #: src/views/SettingsDialog.qml:100
 msgid "Previews"
-msgstr "预览功能，可查看文档的缩略图。"
+msgstr "预览"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["094a4cc6a420ac34499b60282a7f1866e5783f2de2e5eb030fead0bb1ecb65d3",
-# "contextual:a06da612e583a8d049b6caffd68fd04a85cd60464cdf9635ac92f417af71b932"]]
+# "contextual:ad30048e64e58cd59ae8e45f965fc9b8debe5dc3278a774c167881b47241c661"]]
 #: src/views/ShortcutsDialog.qml:33
 msgid "Reader"
 msgstr "阅读器"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["0cca2b02cc67d7940be17ce292a7241d4950de5e081893c428cb898d51e1ae84",
-# "contextual:b932e63cbe36346ef507b8ffdeaf2bcf53b865f3c5499719e6ece85a4488a4e3"]]
+# [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
+# "contextual:8e0e452769afbc8f76fc62b75d76155f56e2ea6c4838d2979650cc9b9c4544a0"]]
 #: src/views/SettingsDialog.qml:69
 msgid "Remove"
-msgstr "删除操作，用于移除选中的文档来源。"
+msgstr "删除"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ecf0ea01192d5a0157d73944f8843ef4bc10163e41b9d21e1e9e08c384ee82e9",
-# "contextual:9ab907ccf025377712ba2cc990011030b868d7732defa6475e20f93e039dbca0"]]
+# "contextual:74986a804b07869137001fb2631ff2173890c201cde3a073a69aca701c94b2c7"]]
 #: src/views/viewer/PdfViewer.qml:348
 msgid "Save Changes"
 msgstr "保存更改"
@@ -349,7 +349,7 @@ msgstr "保存更改"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["44ce7ae909bbb28bbbe3cbbba8d617b71217869d62741b4c104dc123a6ef603d",
-# "contextual:4f5b361dca9cb67d9b8df15e1c4caf37918ef3e31f2b2e6c43eca510cb0ae482"]]
+# "contextual:53518638d87d51fa7e3a8e98580ee129dbebdcd99885a615eef1094a2c200d17"]]
 #: src/views/ShortcutsDialog.qml:93
 msgid "Search"
 msgstr "搜索"
@@ -357,7 +357,7 @@ msgstr "搜索"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bafd0e26bdd0869adcbea7cf37e3229fb8f5c2253302af1cbb21d3b744e0fb43",
-# "contextual:c9d6a2582dc6b07149f80f66e14b5337b9cef9325521c3132c970a39c7c048b7"]]
+# "contextual:72a649348f1fbe5880842d20cf7f587f311b3dce4764ec59c6b95f90f8223188"]]
 #: src/views/viewer/PdfViewer.qml:387
 msgid "Search in document"
 msgstr "在文档中搜索"
@@ -365,7 +365,7 @@ msgstr "在文档中搜索"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c304ad38736dae2e053d63f67e4f7a6c22c0245a33e54e6a6c79f93ae0a82eeb",
-# "contextual:da9b4ebd8d79b4724557c176083bfa2285960bb86a074789726df2d963ab32da"]]
+# "contextual:836f157f0625340cd92722e4b47b78b6a42566896f2fa1577c449096a71ab4dc"]]
 #: src/views/library/BrowserPage.qml:280
 msgid "Search..."
 msgstr "搜索..."
@@ -377,23 +377,23 @@ msgstr "设置"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["338c8ac89226e2ed9ceb32ee44d43a1f1d9651c2bed9e8d15612405bea5ccfd6",
-# "contextual:bb64494bb310cbb39ca678ae36284fc42488e25609991b8a84ef9e72cadb6e53"]]
+# "contextual:0e6e5f923dc7aa0ac746e01427bd49d7959d12d571760e9b0553bf051b572a6a"]]
 #: src/main.cpp:40 src/main.qml:19
 msgid "Shelf"
 msgstr "Shelf"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c1caf0955a15626d8f7e953327e9b8f0ad5dba29047c350386071dfc4e2d491a",
-# "contextual:69feb140468dbec8fa3f98347aac6f6e59e97934b3c448316258610910e0ce08"]]
+# [["24065b10bee3eaeb9fd9cba70f3feccee48724fc303aa3baed2083421d846e6f",
+# "contextual:fb4607c1654a7cf4c0b1bdb059dafa4380612cedea2848d8ec8544a5d43c570f"]]
 #: src/views/viewer/EpubViewer.qml:33
 msgid "Shelf does not currently provide an EPUB reader."
-msgstr "当前Shelf不提供EPUB阅读器"
+msgstr "目前，Shelf尚未提供EPUB阅读器。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6ab335864461b29576c0b4e9a9f82c34b309b020bdcc58d4e916150889d5d1ea",
-# "contextual:ade1e62adc44650bbd0dc36f9c0af0953e3d3fa5a748f75e5c2d2ed9e89e4b8c"]]
+# "contextual:e27a57d9fdb0f9234b22133953a51c28ab98e0eb6c02279bed69aa205b880256"]]
 #: src/views/ShortcutsDialog.qml:26 src/views/library/BrowserPage.qml:333
 #: src/views/viewer/DocumentViewer.qml:314
 msgid "Shortcuts"
@@ -402,7 +402,7 @@ msgstr "快捷方式"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4e1449e7d5e505938ac1d0b7c392f67850ade1cd95cc7daa4e276889fa70a1f5",
-# "contextual:69f92762e877581d9b08966aa8198cc4f3dd77047e370d678335f85b3feb8da4"]]
+# "contextual:adab9110bc6c3b1af77e9bd707c3a59ec85c4f7106508cdce15f78b6f622d366"]]
 #: src/views/library/BrowserPage.qml:297 src/views/library/BrowserPage.qml:376
 msgid "Show"
 msgstr "显示"
@@ -410,7 +410,7 @@ msgstr "显示"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f9508d540cf573a216ebcbc3f55a34e8019eaf86bbc0be35abf570243546e46c",
-# "contextual:8da80fcfd6dc10fd5c49eaaa6399bb4c01f63b5002c2fc90febcef0cb2dc3510"]]
+# "contextual:2ade5cd63ddb4578a62a1799fcf635673d9ce40814a65e4dcf03c476d6510f21"]]
 #: src/views/viewer/PdfViewer.qml:312
 msgid "Show table of contents"
 msgstr "显示目录"
@@ -425,11 +425,11 @@ msgstr "来源"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7225d8000fe38db09531ec781acfa780ab891b00cd4ae5376aaa23dd85f6717c",
-# "contextual:d97a1eff5730e3099e71ee6050ff0936dd7318c43757fc4f6354d7a755d5a5b9"]]
+# [["268ac2a5c71bd0e331dd2ea18a9e8e663aa87eccf4761a862a7f48a9b2620890",
+# "contextual:d8ebda189baf39ee72132b84cf87e797b0b2ca079790f9decaada4c66ed01eca"]]
 #: src/views/SettingsDialog.qml:124
 msgid "Text Detection"
-msgstr "文本检测功能，可帮助您识别文档中的文本。"
+msgstr "文本检测"
 
 #: src/views/library/BrowserPage.qml:224
 msgid "Title"
@@ -437,24 +437,24 @@ msgstr "标题"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8f32cba552f0ccfa5399f9e7995d989e9ed146784a806900845e561c9392cf3e",
-# "contextual:7d6f351f39b447ce17986eae74ea292fc07dcc53cd475295284b9b2496d668b9"]]
+# [["32e9db9fb5a839a3660cf9156dc113caeed0aa5779d9f4cb1ded33fdedf24631",
+# "contextual:e75bf17f22b58f0f5102267419d14c8935f9a4387db92754ca85ee81ef3dad04"]]
 #: src/views/library/BrowserPage.qml:184
 msgid "p. %1"
-msgstr "第 %1 页"
+msgstr "第%1页"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["56b17e3cdef0e1566c6ce98244833b9dac8fbd8a748317076c27f9fb5a15f663",
-# "contextual:dd35b21daff618634792d37740a1f6b7afd02f11f38d0ecfa0abb3d7f3559f6a"]]
+# [["3eda8cf53bac482acabe9c326b0d7bbe8b57ccde892b5b5dc50619ad6dec4c63",
+# "contextual:8691b01f88555e46ff728dec962d728a8780df9d403b45b265ab40b6f0112899"]]
 #: src/views/library/BrowserPage.qml:183
 msgid "p. %1 / %2"
-msgstr "第 %1 页 / %2 页"
+msgstr "第 %1 页 / 共 %2 页"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
-# "contextual:0a1deeafce3275d34101e273d45293e85886621e53b13a325079b68216cd7303"]]
+# "contextual:dc3609240c82bb9fd8ca944a553f41f918bb2911fc308a88423e2ea57a20b0e9"]]
 #: src/main.cpp:44
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
