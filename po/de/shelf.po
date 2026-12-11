@@ -158,12 +158,11 @@ msgstr "Anzeigen von Vorschaubildern."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d6bd8c0aeee80fedb2dbf05c973100c3db04be90c072a88572533f2684131a36",
+# [["836ae935629796c14593cc87e3844a861cef5cabf0ef10f0f2695f4cb3e8317b",
 # "contextual:978da6054c3d91a44749d702c41b038f7510d09fb6afc875918176d8b99ef67e"]]
 #: src/views/ShortcutsDialog.qml:56
-#, fuzzy
 msgid "Document"
-msgstr "Document"
+msgstr "Dokument"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
